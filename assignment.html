@@ -41,13 +41,13 @@
   <section>
     <h2 class="font-bold text-2xl mt-5">Available jobs</h2>
     <div role="button" class="tabs">
-  <a role="tab" class="tab  tab-active">All</a>
-  <a role="tab" class="tab">Interview</a>
+  <a  role="tab" class="tab  tab-active">All</a>
+  <a onclick="showOnly('card-1')" role="tab" class="tab">Interview</a>
   <a role="tab" class="tab">Rejected</a>
   </section>
   <section>
         
-  <div id="card-1" class="job-card w-full bg-white h-[280px] shadow mt-9">
+  <div  id="card-1" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
      <h2 class="font-bold">Mobile First Corp</h2>
     <p class=" text-gray-500">React Native Developer</p>
@@ -57,19 +57,18 @@
      users worldwide.</p>
 
    <div class="actions">
-     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+     <button  onclick="showOnly('card-1')"  class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
       <button  class="reject  btn btn-outline btn-error">Reject</button>
    </div>
    </div>
   </div>
   <div id="card-2" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+     <h2 class="font-bold">WebFlow Agency</h2>
+    <p class=" text-gray-500">Web Designer & Developer</p>
+    <p  class=" text-gray-500 text-sm" >Los Angeles, CA • Part-time • $80,000 - $120,000</p>
   <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
+   <p class="text-sm text-gray-500">Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends..</p>
 
    <div class="actions">
      <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
@@ -79,12 +78,11 @@
   </div>
   <div id="card-3" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+     <h2 class="font-bold">DataViz Solutions</h2>
+    <p class=" text-gray-500">Data Visualization Specialist</p>
+    <p  class=" text-gray-500 text-sm" >Boston, MA • Full-time • $125,000 - $165,000</p>
   <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
+   <p class="text-sm text-gray-500">Transform complex data into compelling visualizations. Required skills: D3.js, React, and strong analytical thinking.</p>
 
    <div class="actions">
      <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
@@ -94,12 +92,11 @@
   </div>
   <div id="card-4" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+     <h2 class="font-bold">CloudFirst Inc</h2>
+    <p class=" text-gray-500">Backend Developer</p>
+    <p  class=" text-gray-500 text-sm" >Seattle, WA • Full-time • $140,000 - $190,000</p>
   <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
+   <p class="text-sm text-gray-500">Design and maintain scalable backend systems using Python and AWS. Work with modern DevOps practices and cloud infrastructure.</p>
 
    <div class="actions">
      <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
@@ -109,12 +106,13 @@
   </div>
   <div id="card-5" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+     <h2 class="font-bold">Innovation Labs</h2>
+    <p class=" text-gray-500">Full Stack Engineer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $120,000 - $160,000</p>
   <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
+   <p class="text-sm text-gray-500">Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included.
+
+   </p>
 
    <div class="actions">
      <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
@@ -124,12 +122,12 @@
   </div>
   <div id="card-6" class="job-card w-full bg-white h-[280px] shadow mt-9">
    <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+     <h2 class="font-bold">TechCorp Industries</h2>
+    <p class=" text-gray-500">Senior Frontend Developer</p>
+    <p  class=" text-gray-500 text-sm" >San Francisco, CA • Full-time • $130,000 - $175,000</p>
   <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
+   <p class="text-sm text-gray-500">We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge 
+    projects.</p>
 
    <div class="actions">
      <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
@@ -152,22 +150,7 @@
    </div>
    </div>
   </div>
-  <div id="card-8" class="job-card w-full bg-white h-[280px] shadow mt-9">
-   <div class="w-11/12 mx-auto space-y-3 mt-5">
-     <h2 class="font-bold">Mobile First Corp</h2>
-    <p class=" text-gray-500">React Native Developer</p>
-    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
-  <button class="status btn w-fit">Not applied</button>
-   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
-     users worldwide.</p>
-
-   <div class="actions">
-     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
-      <button  class="reject  btn btn-outline btn-error">Reject</button>
-   </div>
-   </div>
-  </div>
- 
+  
 
   </section>
 <script src="/assin.js"></script>
