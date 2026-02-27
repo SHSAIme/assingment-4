@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       
+</head>
+<body class=" w-8/12 mx-auto ">
+    <section class="mt-[100px] py-4 border-b-1 mb-0">
+        <header>
+            <h1 class="font-bold text-xl mb-5">Job Application Tracker</h1>
+            <div class="grid grid-cols-3 gap-[20px]">
+                <div class="card w-full h-[97px] bg-base-200 shadow py-5 px-3">
+                    <h2 class="font-bold">Total</h2>
+                    <h1 class="font-bold text-xl "> 8</h1>
+
+
+                </div>
+                <div class="card w-full h-[97px] bg-base-200 shadow py-5 px-3">
+                    <h2 class="font-bold">Interview</h2>
+                    <h1 id="count-1" class="font-bold text-xl text-green-400 "> 0</h1>
+
+
+                </div>
+                <div class="card w-full h-[97px] bg-base-200 shadow py-5 px-3">
+                    <h2  class="font-bold">Rejected</h2>
+                    <h1 id="count-2" class="font-bold text-xl text-red-400"> 0</h1>
+
+
+                </div>
+                
+            </div>
+
+      
+        </header>
+    </section>
+  <section>
+    <h2 class="font-bold text-2xl mt-5">Available jobs</h2>
+    <div role="button" class="tabs">
+  <a role="tab" class="tab  tab-active">All</a>
+  <a role="tab" class="tab">Interview</a>
+  <a role="tab" class="tab">Rejected</a>
+  </section>
+  <section>
+        
+  <div id="card-1" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-2" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-3" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-4" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-5" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-6" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-7" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+  <div id="card-8" class="job-card w-full bg-white h-[280px] shadow mt-9">
+   <div class="w-11/12 mx-auto space-y-3 mt-5">
+     <h2 class="font-bold">Mobile First Corp</h2>
+    <p class=" text-gray-500">React Native Developer</p>
+    <p  class=" text-gray-500 text-sm" >Remote • Full-time • $130,000 - $175,000</p>
+  <button class="status btn w-fit">Not applied</button>
+   <p class="text-sm text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of
+     users worldwide.</p>
+
+   <div class="actions">
+     <button   class="interview interview-btn  btn btn-outline btn-accent">Interview</button>
+      <button  class="reject  btn btn-outline btn-error">Reject</button>
+   </div>
+   </div>
+  </div>
+ 
+
+  </section>
+<script src="/assin.js"></script>
+  
+</body>
+</html>
